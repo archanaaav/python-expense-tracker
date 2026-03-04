@@ -19,3 +19,10 @@ The objective of this project is to practice basic Python programming concepts s
 
 ## Outcome
 The program helps track expenses and demonstrates how Python can be used for simple financial data processing.
+## How to Run
+
+1. Install Python
+2. Download the project
+3. Run the program using:
+
+python expense_tracker.py
